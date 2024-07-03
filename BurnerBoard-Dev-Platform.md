@@ -5,21 +5,16 @@ Hardware:
 
 Hardware: 
 Necessary pieces:
-Nano Pi  
-https://www.friendlyelec.com/index.php?route=product/product&product_id=275
-eMMC module 16GB (8GB won’t work)  https://www.amazon.com/gp/product/B07JHNZZXG/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1
-Heat sink
-https://www.amazon.com/gp/product/B07J9ZB8MM/ref=ppx_yo_dt_b_asin_title_o00_s01?ie=UTF8&psc=1
-LED board (get this from Richard because he has several extras)
+* Nano Pi https://www.friendlyelec.com/index.php?route=product/product&product_id=275
+* eMMC module 16GB (8GB won’t work)  https://www.amazon.com/gp/product/B07JHNZZXG/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1
+* Heat sink https://www.amazon.com/gp/product/B07J9ZB8MM/ref=ppx_yo_dt_b_asin_title_o00_s01?ie=UTF8&psc=1
+* LED board (get this from Richard because he has several extras)
 
-Sabrent 5V 4A power adapter
-https://www.amazon.com/gp/product/B00MRGKPH8/ref=ppx_yo_dt_b_asin_title_o00_s06?ie=UTF8&psc=1
-Teensy 3.6 (must be this one) with pins
-https://www.sparkfun.com/products/14057
-SmartLED Shield for Teensy.  For connecting teensy to panel: 
-https://www.sparkfun.com/products/15046
-http://docs.pixelmatix.com/SmartMatrix/
-MicroSD card (>= 16GB)
+* Sabrent 5V 4A power adapter https://www.amazon.com/gp/product/B00MRGKPH8/ref=ppx_yo_dt_b_asin_title_o00_s06?ie=UTF8&psc=1
+* Teensy 3.6 (must be this one) with pins https://www.sparkfun.com/products/14057
+* SmartLED Shield for Teensy.  For connecting teensy to panel: https://www.sparkfun.com/products/15046
+* http://docs.pixelmatix.com/SmartMatrix/
+* MicroSD card (>= 16GB)
 
 Snip the end of the cable of the Sabrent power supply; split strip the ends of wires and solder them to the pads of the board.  Make sure that you correctly line up the polarity i.e. which is VCC and which is ground.  To do so you should use a multimeter on the bare ends.  Reversing this can fry your panel, so I recommend you check twice and label one of the wires.  
 Insert the Teensy into the shield, and then into the panel.  Since this is a tester it likely does not need soldering. 
@@ -46,15 +41,3 @@ If you need to verify what is happening, you can use the HDMI to connect a monit
 Open the project in Android Studio. 
 
 Make or get an image.     Connect your MicroSD to your android dev and flash it with the latest apk. Then remove it and insert it into the nano pi. 
-
-X G How wide is Pegasus? How long is Pegasus?
-X St WiFi at plug. 
-X St What is the voltage at the circuit? 12.13
-O What does the square wave look like at the first LED strip’s end? Voltage and shape. 
-X G Get 3wires to connect to end, scope, jumper wire
-
-Voltage at source 12.13
-Voltage at mid of top strip 12.04
-Signal voltage at mid of top strip 4.
-
----------------
