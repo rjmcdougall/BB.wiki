@@ -1,5 +1,3 @@
-Welcome to the BB wiki!
-
 # Because Proto can't remember _everything_ and sometimes he is busy playing with his kids.
 
 Welcome BurnerBoard builders and other members of the Blinky Things community! Please add to this wiki.
